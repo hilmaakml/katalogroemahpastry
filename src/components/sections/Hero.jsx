@@ -1,3 +1,3 @@
 export default function Hero() {
-  return <section className="hero page-width"><h1>Mau jajan apa hari ini?</h1></section>
+  return <section className="hero page-width"><h1>Selamat datang di Roemah Pastry</h1></section>
 }
