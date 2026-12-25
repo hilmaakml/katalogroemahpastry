@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <rect width="600" height="600" fill="#F3E4C9"/>
+  <g fill="none" stroke="#8A5F41" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+    <path d="M170 300h260v70a36 36 0 0 1-36 36H206a36 36 0 0 1-36-36z"/>
+    <path d="M170 300c0-44 36-70 130-70s130 26 130 70"/>
+    <path d="M300 230v-42"/>
+    <path d="M300 172c-11-12-11-27 0-39 11 12 11 27 0 39z"/>
+  </g>
+  <text x="300" y="480" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#8A5F41">Foto kue</text>
+</svg>

@@ -1,0 +1,1084 @@
+[
+  {
+    "id": "risol-sayur",
+    "name": "Risol Sayur",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/risol-sayur.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "risol-mayo",
+    "name": "Risol Mayo",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "sosis-solo",
+    "name": "Sosis Solo",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/sosis-solo-baru.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pastel-bihun",
+    "name": "Pastel Bihun",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/pastel.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 1500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pastel-sayur",
+    "name": "Pastel Sayur",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/pastel.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "buras-oncom",
+    "name": "Buras Oncom",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/buras-oncom-sayur.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true,
+    "gallery": [
+      "/images/buras-oncom.jpeg"
+    ]
+  },
+  {
+    "id": "buras-sayur",
+    "name": "Buras Sayur",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/buras-oncom-sayur.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true,
+    "gallery": [
+      "/images/buras-sayur.jpeg"
+    ]
+  },
+  {
+    "id": "ketan-serundeng",
+    "name": "Ketan Serundeng",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/ketan-serundeng.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "lemper-abon",
+    "name": "Lemper Abon",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "lemper-ayam",
+    "name": "Lemper Ayam",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "waffle",
+    "name": "Waffle",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/waffle-2.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true,
+    "gallery": [
+      "/images/waffle.jpeg"
+    ]
+  },
+  {
+    "id": "kue-lumpur",
+    "name": "Kue Lumpur",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/kue-lumpur.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": null
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pukis",
+    "name": "Pukis",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 3000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "nona-manis",
+    "name": "Nona Manis",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "Besar",
+        "price": 2000
+      },
+      {
+        "label": "Kecil",
+        "price": 1500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bugis-mandi",
+    "name": "Bugis Mandi",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-mekar",
+    "name": "Bolu Mekar",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/bolu-mekar.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 1500
+      }
+    ],
+    "tags": [
+      "Bolu Kukus Mekar"
+    ],
+    "available": true
+  },
+  {
+    "id": "bolu-mekar-gula-merah",
+    "name": "Bolu Mekar Gula Merah",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "centi-manis",
+    "name": "Centi Manis",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/centi-manis.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "ketan-srikaya",
+    "name": "Ketan Srikaya",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/ketan-srikaya-2.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [
+      "Ketan Srikaya Potong"
+    ],
+    "available": true
+  },
+  {
+    "id": "wajik-ketan",
+    "name": "Wajik Ketan",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/wajik-ketan.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "dadar-gulung",
+    "name": "Dadar Gulung",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/dadar-gulung-2.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true,
+    "gallery": [
+      "/images/dadar-gulung.jpeg"
+    ]
+  },
+  {
+    "id": "putu-ayu",
+    "name": "Putu Ayu",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 1500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-pisang",
+    "name": "Bolu Pisang",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/bolu-pisang-2.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 45000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-tape",
+    "name": "Bolu Tape",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 45000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-karamel",
+    "name": "Bolu Karamel",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/bolu-karamel-2.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 55000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-ketan",
+    "name": "Bolu Ketan",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/bolu-ketan.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 60000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-marmer",
+    "name": "Bolu Marmer",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/bolu-marmer.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 85000
+      }
+    ],
+    "tags": [
+      "Marmer Cake"
+    ],
+    "available": true
+  },
+  {
+    "id": "bolu-pelangi",
+    "name": "Bolu Pelangi",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/placeholder.svg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 45000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "brownies-potong",
+    "name": "Brownies Potong",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/brownies-potong.jpeg",
+    "unit": "box",
+    "variants": [
+      {
+        "label": "",
+        "price": 75000
+      }
+    ],
+    "tags": [],
+    "available": true,
+    "gallery": [
+      "/images/brownies-potong-1.jpeg",
+      "/images/brownies-potong-2.jpeg",
+      "/images/brownies-potong-4.jpeg",
+      "/images/brownies-potong-5.jpeg"
+    ]
+  },
+  {
+    "id": "bugis-ketan-hitam",
+    "name": "Bugis Ketan Hitam",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/bugis-ketan-hitam.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "cum-cum-pastry",
+    "name": "Cum Cum Pastry",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/cum-cum-pastry.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "fudgy-brownies",
+    "name": "Fudgy Brownies",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/fudgy-brownies.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 8000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "kue-ku-jeruk",
+    "name": "Kue Ku Jeruk",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/kue-ku-jeruk.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "kue-tampah",
+    "name": "Kue Tampah",
+    "category": "paket-hantaran",
+    "description": "",
+    "image": "/images/kue-tampah.jpeg",
+    "unit": "paket",
+    "variants": [
+      {
+        "label": "",
+        "price": 200000
+      }
+    ],
+    "tags": [
+      "Kue Nampah"
+    ],
+    "available": true
+  },
+  {
+    "id": "kue-nampan",
+    "name": "Kue Nampan",
+    "category": "paket-hantaran",
+    "description": "",
+    "image": "/images/kue-nampan.jpeg",
+    "unit": "paket",
+    "variants": [
+      {
+        "label": "",
+        "price": 75000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "lukchup",
+    "name": "Lukchup",
+    "category": "paket-hantaran",
+    "description": "",
+    "image": "/images/lukchup.jpeg",
+    "unit": "paket",
+    "variants": [
+      {
+        "label": "",
+        "price": 85000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "onde-onde",
+    "name": "Onde-Onde",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/onde-onde.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pie-brownies",
+    "name": "Pie Brownies",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/pie-brownies.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pie-buah",
+    "name": "Pie Buah",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/pie-buah.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pie-susu",
+    "name": "Pie Susu",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/pie-susu.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "rainbow-gulung",
+    "name": "Rainbow Gulung",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/rainbow-gulung.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "semar-mendem",
+    "name": "Semar Mendem",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/semar-mendem.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "sengkulun-ubi",
+    "name": "Sengkulun Ubi",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/sengkulun-ubi.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 55000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "strawberry-choco-tart",
+    "name": "Strawberry Choco Tart",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/strawberry-choco-tart.jpeg",
+    "unit": "kue",
+    "variants": [
+      {
+        "label": "",
+        "price": 150000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "talam-jagung",
+    "name": "Talam Jagung",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/talam-jagung.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "wajik-love-hantaran",
+    "name": "Wajik Love Hantaran",
+    "category": "paket-hantaran",
+    "description": "",
+    "image": "/images/wajik-love-hantaran.jpeg",
+    "unit": "paket",
+    "variants": [
+      {
+        "label": "",
+        "price": 185000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "black-forest",
+    "name": "Black Forest",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/black-forest.jpeg",
+    "unit": "kue",
+    "variants": [
+      {
+        "label": "",
+        "price": 165000
+      }
+    ],
+    "tags": [
+      "Blackforest"
+    ],
+    "available": true,
+    "gallery": [
+      "/images/black-forest-2.jpeg"
+    ]
+  },
+  {
+    "id": "bolu-pandan",
+    "name": "Bolu Pandan",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/bolu-pandan.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 45000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-pandan-keju",
+    "name": "Bolu Pandan Keju",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/bolu-pandan-keju.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 45000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "bolu-tape-keju",
+    "name": "Bolu Tape Keju",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/bolu-tape-keju.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 45000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "brownies-kukus",
+    "name": "Brownies Kukus",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/brownies-kukus.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 45000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "choco-strawberry-ukuran-22",
+    "name": "Choco Strawberry Ukuran 22",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/choco-strawberry-ukuran-22.jpeg",
+    "unit": "kue",
+    "variants": [
+      {
+        "label": "",
+        "price": 185000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "fudgy-brownies-box",
+    "name": "Fudgy Brownies Box",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/fudgy-brownies-box.jpeg",
+    "unit": "box",
+    "variants": [
+      {
+        "label": "",
+        "price": 75000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "kue-ulang-tahun-karakter",
+    "name": "Kue Ulang Tahun Karakter",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/kue-ulang-tahun-karakter.jpeg",
+    "unit": "kue",
+    "variants": [
+      {
+        "label": "",
+        "price": 150000
+      }
+    ],
+    "tags": [
+      "Kue Ultah Karakter"
+    ],
+    "available": true
+  },
+  {
+    "id": "lapis-beras",
+    "name": "Lapis Beras",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/lapis-beras.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "lemper-ayam-bakar",
+    "name": "Lemper Ayam Bakar",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/lemper-ayam-bakar.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 3000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "marmer-ekonomis",
+    "name": "Marmer Ekonomis",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/marmer-ekonomis.jpeg",
+    "unit": "loyang",
+    "variants": [
+      {
+        "label": "",
+        "price": 40000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "martabak-mini",
+    "name": "Martabak Mini",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/martabak-mini.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pizza-mini",
+    "name": "Pizza Mini",
+    "category": "jajanan-asin",
+    "description": "",
+    "image": "/images/pizza-mini.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "puding-susu-buah",
+    "name": "Puding Susu Buah",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/puding-susu-buah.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 3000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "pukis-topping-5-pcs",
+    "name": "Pukis Topping (5 pcs)",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/pukis-topping-5-pcs.jpeg",
+    "unit": "paket",
+    "variants": [
+      {
+        "label": "",
+        "price": 15000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "soes-buah",
+    "name": "Soes Buah",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/soes-buah.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 3500
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "talam-srikaya-mini",
+    "name": "Talam Srikaya Mini",
+    "category": "jajanan-manis",
+    "description": "",
+    "image": "/images/talam-srikaya-mini.jpeg",
+    "unit": "pcs",
+    "variants": [
+      {
+        "label": "",
+        "price": 2000
+      }
+    ],
+    "tags": [],
+    "available": true
+  },
+  {
+    "id": "tart-cokelat-siram",
+    "name": "Tart Cokelat Siram",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/tart-cokelat-siram.jpeg",
+    "unit": "kue",
+    "variants": [
+      {
+        "label": "",
+        "price": 150000
+      }
+    ],
+    "tags": [
+      "Tart Siram Cokelat"
+    ],
+    "available": true,
+    "gallery": [
+      "/images/tart-cokelat-siram-2.jpeg"
+    ]
+  },
+  {
+    "id": "tart-love-birthday",
+    "name": "Tart Love Birthday",
+    "category": "bolu-loyang",
+    "description": "",
+    "image": "/images/tart-love-birthday.jpeg",
+    "unit": "kue",
+    "variants": [
+      {
+        "label": "",
+        "price": 150000
+      }
+    ],
+    "tags": [],
+    "available": true
+  }
+]

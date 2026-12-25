@@ -1,0 +1,19 @@
+{
+  "name": "Roemah Pastry",
+  "tagline": "Kue rumahan, dipanggang tiap hari dari dapur kami.",
+  "description": "Jajanan pasar asin dan manis per pcs, serta bolu per loyang. Pesan lewat WhatsApp.",
+  "whatsapp": "6281314130886",
+  "whatsappGreeting": "Halo Roemah Pastry, saya mau tanya kue",
+  "address": "[ALAMAT TOKO], [Kelurahan], [Kota]",
+  "mapsUrl": "",
+  "minimumOrder": "[Contoh: minimal 20 pcs untuk jajanan, pesan H-1]",
+  "hours": [
+    { "days": "Senin – Jumat", "time": "08.00 – 17.00" },
+    { "days": "Sabtu", "time": "08.00 – 14.00" },
+    { "days": "Minggu", "time": "Libur" }
+  ],
+  "instagram": {
+    "handle": "@roemahpastry",
+    "url": "https://instagram.com/roemahpastry"
+  }
+}
